@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Daily Note</title>
+
+</head>
+
+<body style="text-align:center;font-family:sans-serif;padding:40px 15px;">
+
+<h2>Daily Note</h2>
+
+<p>TikTok Liteの招待ページへ移動します。</p>
+
+<a href="https://www.tiktok.com/d/2/ZS954Jv1YhW7H-MDkh9/"
+
+style="display:inline-block;padding:15px 25px;background:#222;color:white;border-radius:10px;text-decoration:none;">
+
+招待ページへ進む
+
+</a>
+
+</body>
+
+</html>
